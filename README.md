@@ -6,8 +6,6 @@ This package also provides a simple **Web Interface** using Streamlit to calcula
 
 ## Installation
 
-## Installation
-
 Use the package manager [pip](https://pip.pypa.io/en/stable/) to install this package.
 
 ```bash
@@ -49,13 +47,13 @@ topsis(input_file, weights, impacts, result_file)
 3. Web Interface (Streamlit)
 To use the graphical web interface provided with this project:
 
-1. Install Streamlit:
+Install Streamlit:
 
 ```bash
 pip install streamlit
 ```
 
-2. Run the App:
+Run the App:
 Navigate to the folder containing app.py and run:
 
 ```bash
@@ -64,7 +62,7 @@ streamlit run app.py
 
 3. Features:
 
-1. Upload your CSV file directly.
-2. Enter weights and impacts in input boxes.
-3. View the Result Table on the web page.
-4. Enter your Email ID to receive the result file automatically.
+   Upload your CSV file directly.
+   Enter weights and impacts in input boxes.
+   View the Result Table on the web page.
+   Enter your Email ID to receive the result file automatically.
