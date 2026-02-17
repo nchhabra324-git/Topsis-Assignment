@@ -59,10 +59,3 @@ Navigate to the folder containing app.py and run:
 ```bash
 streamlit run app.py
 ```
-
-3. Features:
-
-   Upload your CSV file directly.
-   Enter weights and impacts in input boxes.
-   View the Result Table on the web page.
-   Enter your Email ID to receive the result file automatically.
